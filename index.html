@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Engineering Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-bg"></div>
+
+<div class="quiz-wrapper">
+
+    <header class="quiz-header">
+        <h1>Web Engineering Quiz</h1>
+        <p>Answer 20 questions to test your skills</p>
+    </header>
+
+    <div id="quiz-container"></div>
+
+    <div class="submit-area">
+        <button id="submitBtn" class="submit-btn">Submit Quiz</button>
+    </div>
+
+</div>
+
+<div id="resultBox" class="result-box hide">
+    <h2>Quiz Result</h2>
+    <p id="scoreText"></p>
+    <button class="retry-btn" onclick="location.reload()">Try Again</button>
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>
